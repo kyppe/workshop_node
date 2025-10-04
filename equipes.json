@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "Real madrid",
+        "country": "Espagne"
+    },
+    {
+        "id": 2,
+        "name": "Manchester united",
+        "country": "Angleterre"
+    },
+    {
+        "id": 3,
+        "name": "Bayern munich",
+        "country": "Allemagne"
+    },
+    {
+        "id": 4,
+        "name": "Juventus",
+        "country": "Italie"
+    },
+    {
+        "id": 5,
+        "name": "EST",
+        "country": "Tunisie"
+    }
+]
